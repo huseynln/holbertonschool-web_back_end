@@ -1,0 +1,2 @@
+// sa
+db.school.find({name:"Holberton school"})

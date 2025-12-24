@@ -1,0 +1,2 @@
+// salam
+db.school.insert({name:"Holberton school"})
